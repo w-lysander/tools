@@ -137,8 +137,8 @@ study_app_env/
 # 图表输出目录
 charts/
 
-# 数据库文件（可选，如果不想同步数据）
-# study_tracker.db
+# 数据库文件（不建议同步到版本控制）
+study_tracker.db
 
 # IDE配置
 .vscode/
